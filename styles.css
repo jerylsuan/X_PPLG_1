@@ -1,0 +1,13 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-image: url('WhatsApp\ Image\ 2025-08-25\ at\ 20.14.08_a905bce5.jpg');
+    background-size: 100px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 70%;
+    margin: auto;
+}

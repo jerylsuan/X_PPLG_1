@@ -1,35 +1,15 @@
-<?php include 'kalkulasi.php' ?>
 <html>
-<head>
-    <title>Konversi Mata Uang</title>
-</head>
-<body>
-    <h1>Rp = <?= $rp; ?></h1>
-    <h1>$ = <?= $dollar; ?></h1>
-    <h1>฿ = <?= $baht; ?></h1>
-    <h1>¥ = <?= $yen; ?></h1>
-    <hr>
-
-    <form method="GET">
-        <label>Rupiah</label>
-            <input type="number" name="rupiah">
-            <input type="submit" name="dor" value="rp">
-        <br>
-        <label>Dollar</label>
-            <input type="number" name="dollar">
-            <input type="submit" name="dor" value="dl">
-        <br>
-        <label>Baht</label>
-            <input type="number" name="baht">
-            <input type="submit" name="dor" value="bt">
-        <br>
-        <label>Yen</label>
-            <input type="number" name="yen">
-            <input type="submit" name="dor" value="y">
-        <br>
-    </form>
-    <a href="index.php">
-        <button>bersihkan</button>
-    </a>
-</body>
+    <head>
+        <title>latihan POST</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <form action="proses.php" method="POST">
+            <label>username</label>    
+            <input type="text" name="user">
+            <label>password</label>
+            <input type="password" name="pass">
+            <input type="submit" value="login">
+        </form>
+    </body>
 </html>
